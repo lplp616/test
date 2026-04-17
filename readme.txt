@@ -4,7 +4,7 @@ Git has a mutable index called stage.
 Git tracks changes of files.
 Creating a new branch is quick AND simple.
 1
-1234
+1234w
 1
 1
 1
